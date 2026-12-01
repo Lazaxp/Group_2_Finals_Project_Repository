@@ -10,23 +10,23 @@
 
 
   const SERVICES = [
-    { id: 'tarpaulin', title: 'Tarpaulin', img: 'tarpauline-popup.png', cardImg: 'svc-tarpaulin.webp', popTitle: 'Tarpaulin', desc: 'Large-format tarpaulin printed in sharp, weather-resistant color. Great for birthdays, school events, store openings, campaigns and street advertising.',
+    { id: 'tarpaulin', title: 'Tarpaulin', cardImg: 'svc-tarpaulin.webp', popupImg: 'tarpauline-popup.png', popTitle: 'Tarpaulin', desc: 'Large-format tarpaulin printed in sharp, weather-resistant color. Great for birthdays, school events, store openings, campaigns and street advertising.',
       points: ['Different sizes and dimensions\n(Sizes from 2×3 ft up to 10×20 ft)', 'Custom designs and layouts', 'Various tarpaulin materials', 'Eco-solvent print for outdoor use', 'Reinforced edges on request'] },
-    { id: 'panaflex', title: 'Panaflex', img: 'svc-panaflex.webp', popTitle: 'Panaflex', desc: 'Bright, durable panaflex prints designed for illuminated signage and business displays. Great for storefronts, lightboxes, and outdoor advertisements.',
+    { id: 'panaflex', title: 'Panaflex', cardImg: 'svc-panaflex.webp', popupImg: 'panaflex-popup.png', popTitle: 'Panaflex', desc: 'Bright, durable panaflex prints designed for illuminated signage and business displays. Great for storefronts, lightboxes, and outdoor advertisements.',
       points: ['Customized signboard designs', 'Different sizes and dimensions\n(ex. 2x3 ft, 3x4 ft, 5x6 ft)', 'Various layouts and colors', 'Full-color printing for vibrant graphics', 'Installation options'] },
-    { id: 'sticker', title: 'Sticker', img: 'svc-sticker.webp', popTitle: 'Sticker', desc: 'High-quality custom stickers printed in vibrant colors and various shapes. Perfect for product labels, packaging, branding, and personal use.',
+    { id: 'sticker', title: 'Sticker', cardImg: 'svc-sticker.webp', popupImg: 'stickers-popup.png', popTitle: 'Sticker', desc: 'High-quality custom stickers printed in vibrant colors and various shapes. Perfect for product labels, packaging, branding, and personal use.',
       points: ['Different sizes and shapes', 'Customized designs', 'Various sticker materials', 'Die-cut and other cutting styles', 'Matte or glossy finishes'] },
-    { id: 'tshirt', title: 'T-shirt Printing', img: 'svc-tshirt.webp', popTitle: 'T-shirt printing', desc: 'Customized shirt printing with vibrant designs and quality finishes. Great for events, organizations, businesses, and personalized apparel.',
+    { id: 'tshirt', title: 'T-shirt Printing', cardImg: 'svc-tshirt.webp', popupImg: 'tshirt-popup.png', popTitle: 'T-shirt printing', desc: 'Customized shirt printing with vibrant designs and quality finishes. Great for events, organizations, businesses, and personalized apparel.',
       points: ['Different shirt sizes and colors', 'Customized designs and artwork', 'Full-color printing options', 'Front and back printing', 'Different printing styles', 'Bulk orders available'] },
-    { id: 'cards', title: 'Calling Cards', img: 'svc-cards.webp', popTitle: 'Calling cards', desc: 'Professionally printed calling cards that make your business stand out. Perfect for sharing contact details and creating a lasting impression.',
+    { id: 'cards', title: 'Calling Cards', cardImg: 'svc-cards.webp', popupImg: 'calling_cards-popup.png', popTitle: 'Calling cards', desc: 'Professionally printed calling cards that make your business stand out. Perfect for sharing contact details and creating a lasting impression.',
       points: ['Customized layouts', 'Different card sizes', 'Various paper types', 'Single or double-sided printing', 'Matte or glossy finishes'] },
-    { id: 'sintra', title: 'Sintra Board', img: 'svc-sentra.webp', popTitle: 'Sintra board', desc: 'Lightweight and durable printed boards with sharp, eye-catching designs. Ideal for signage, displays, presentations, and promotional materials.',
+    { id: 'sintra', title: 'Sintra Board', cardImg: 'svc-sentra.webp', popupImg: 'sintra_board-popup.png', popTitle: 'Sintra board', desc: 'Lightweight and durable printed boards with sharp, eye-catching designs. Ideal for signage, displays, presentations, and promotional materials.',
       points: ['Custom sizes and dimensions', 'Available in different thicknesses', 'Smooth surface for quality printing'] },
-    { id: 'ink', title: 'Ink', img: 'svc-ink.webp', popTitle: 'Ink', desc: 'Quality printing ink designed to deliver rich colors and clear results. Perfect for maintaining vibrant prints and consistent output.',
+    { id: 'ink', title: 'Ink', cardImg: 'svc-ink.webp', popupImg: 'ink-popup.png', popTitle: 'Ink', desc: 'Quality printing ink designed to deliver rich colors and clear results. Perfect for maintaining vibrant prints and consistent output.',
       points: ['Available colors: Red, Blue, Yellow, and Black', 'Different ink brands', 'Different bottle sizes and capacities', 'Compatible ink types for various printer models'] },
-    { id: 'souvenir', title: 'Souvenirs', img: 'svc-souvenir.webp', popTitle: 'Souvenirs', desc: 'Personalized souvenirs made to make every occasion memorable. Great for birthdays, weddings, celebrations, giveaways, and special events.',
+    { id: 'souvenir', title: 'Souvenirs', cardImg: 'svc-souvenir.webp', popupImg: 'souvenirs-popup.png', popTitle: 'Souvenirs', desc: 'Personalized souvenirs made to make every occasion memorable. Great for birthdays, weddings, celebrations, giveaways, and special events.',
       points: ['Customized names, photos, and messages', 'Personalized designs', 'Different souvenir styles and materials', 'Event-themed layouts', 'Available for individual and bulk orders'] },
-    { id: 'layout', title: 'Layouting', img: 'svc-layouting.webp', popTitle: 'Layouting', desc: 'Creative and customized design layouts made to bring your ideas to life. Perfect for banners, invitations, business materials, and other print projects.',
+    { id: 'layout', title: 'Layouting', cardImg: 'svc-layouting.webp', popupImg: 'layouting-popup.png', popTitle: 'Layouting', desc: 'Creative and customized design layouts made to bring your ideas to life. Perfect for banners, invitations, business materials, and other print projects.',
       points: ['Different invitation sizes', 'Customized themes and layouts', 'Personalized event details', 'Different design styles', 'Various paper types', 'High-resolution and print-ready designs'] }
   ];
  
@@ -72,7 +72,7 @@
     b.style.setProperty('--d', (i % 3) * 0.08 + 's');
     b.setAttribute('aria-haspopup', 'dialog');
     b.setAttribute('aria-label', `${s.title} — open details`);
-    b.innerHTML = `<span class="svc__img"><img src="images/${s.cardImg || s.img}" alt="" loading="lazy"></span>
+    b.innerHTML = `<span class="svc__img"><img src="images/${s.cardImg}" alt="" loading="lazy"></span>
       <span class="svc__body"><span class="svc__title">${esc(s.title)}</span><span class="svc__open">Open page ${EXT_ICON}</span></span>`;
     b.addEventListener('click', () => openService(s));
     grid.appendChild(b);
@@ -219,7 +219,7 @@
   let currentService = null;
   function openService(s) {
     currentService = s;
-    $('#svcImg').src = 'images/' + s.img; $('#svcImg').alt = s.title;
+    $('#svcImg').src = 'images/' + s.popupImg; $('#svcImg').alt = s.title;
     $('#svcTitle').textContent = s.popTitle || s.title;
     $('#svcDesc').textContent = s.desc;
     $('#svcList').innerHTML = (s.points || SEND_US).map(t => `<li>${esc(t).replace(/\n/g, '<br>')}</li>`).join('');

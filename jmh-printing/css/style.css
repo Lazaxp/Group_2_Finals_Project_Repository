@@ -157,7 +157,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
   background:linear-gradient(180deg,#c6e2fb 0%,#b9eef0 100%);
   overflow:hidden;
   border-block:1px solid #27406e}
-.services::before{content:"";position:absolute;inset:0;background:url(../images/bg-splash.webp) center/cover no-repeat;opacity:.9;pointer-events:none}
+.services::before{content:"";position:absolute;inset:0;background:url(../images/servicesbg.png) center/cover no-repeat;opacity:.9;pointer-events:none}
 .services .container{
   position:relative;
   }
@@ -365,9 +365,9 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .lb-nav:hover{background:var(--royal)}
 .lb-prev{left:10px}.lb-next{right:10px}
 
-.modal--light{width:min(900px,calc(100vw - 28px));border:4px solid var(--card-border);border-radius:19px;background:#13294f;overflow-y:auto}
+.modal--light{width:min(900px,calc(100vw - 28px));border:4px solid var(--card-border);border-radius:19px;background:#13294f;overflow:hidden}   
 .modal--light::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}   
-.modal--light img{width:100%;height:min(60svh,560px);max-height:none;object-fit:cover;object-position:center;background:#cfd8e6}
+.modal--light img{aspect-ratio:2.4/1;height:auto;max-height:none;object-fit:cover;background:#cfd8e6}   
 .modal--light figcaption{background:#13294f;padding:14px 22px 16px}
 .modal--light figcaption strong{font-size:18px}
 .modal--light figcaption span{font-size:14px;line-height:1.25}
@@ -413,8 +413,6 @@ body.lock{overflow:hidden}
   .nav__links li:last-child a{border:0}
   .nav__links a::after{display:none}
   .grid-services,.grid-projects{grid-template-columns:1fr}
-  .contact__grid .form{order:1}
-  .contact__grid .info{order:2}
   .row{grid-template-columns:1fr;gap:20px}
   .hero__cta .btn{flex:1 1 200px}
   .card,.form,.info{padding:24px 20px}
@@ -449,34 +447,11 @@ body.lock{overflow:hidden}
 
 /* Phone service cards (match Figma) */
 @media (max-width:760px){
-  .grid-services{gap:6px;padding:0 12px;margin-top:40px}
-  .svc{border-width:5px}
+  .grid-services{gap:11px;padding:0 14px}
+  .svc{border-width:4px}
   .svc__img{height:140px;padding:8px 0}
-  .svc__body{min-height:85px;justify-content:center;padding:12px 20px}
-  .svc__title{font-size:17px}
-  .svc__open{font-size:15px}
-  .svc__open svg{width:16px;height:16px}
-
-  .svc__img{height:140px;padding:0}
-  .grid-services .svc:nth-child(1) .svc__img img{scale:.95;translate:3px 0}
-  .grid-services .svc:nth-child(2) .svc__img img{scale:.85;translate:-6px 6px}
-  .grid-services .svc:nth-child(3) .svc__img img{scale:1.04;translate:8px -3px}
-  .grid-services .svc:nth-child(4) .svc__img img{scale:.98;translate:11px 3px}
-}
-
-/* Phone service popup (match Figma) */
-@media (max-width:760px){
-  .modal{width:calc(100vw - 50px);border-radius:20px}
-  .modal[open]{grid-template-columns:1fr 1fr}
-  .modal__close{width:30px;height:30px;font-size:20px;right:10px;top:10px}
-  .modal__media{min-height:0;padding:10px}
-  .modal__media img{max-height:150px}
-  .modal__body{padding:36px 14px 16px;gap:8px}
-  .modal__body h3{font-size:18px}
-  .modal__body p{font-size:11.5px;line-height:1.35}
-  .modal__body h4{font-size:10px;margin-top:2px}
-  .modal__body li{font-size:11px;line-height:1.4;padding-left:18px}
-  .modal__actions{padding-top:8px}
-  .modal__actions .btn{font-size:12px;padding:8px 12px}
-  .modal__actions .btn--ghost-dark{display:none}
-}
+  .svc__body{min-height:87px;justify-content:center;padding:12px 20px}
+  .svc__title{font-size:16px}
+  .svc__open{font-size:13px}
+  .svc__open svg{width:14px;height:14px}
+  }

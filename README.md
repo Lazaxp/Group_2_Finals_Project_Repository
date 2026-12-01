@@ -1,2 +1,2 @@
-# WebDesignCollab
-Web Design Collaboration Activity for PELEC201 to test collaboration work
+# JMH_Printing_Website
+Web Design Collaboration Repository for PELEC201 Finals Activity: Local Business Website 

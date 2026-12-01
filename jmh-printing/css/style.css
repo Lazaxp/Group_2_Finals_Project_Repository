@@ -384,7 +384,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 /* >>>>>>>>>> CHANGED: bigger service pop-up (scales with the screen) >>>>>>>>>> */
 #serviceModal{width:min(1280px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   /* CHANGED: was 860px wide */
 #serviceModal .modal__media{position:relative;min-height:min(640px,calc(100svh - 80px));padding:0;overflow:hidden}
-#serviceModal .modal__media img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center bottom;mix-blend-mode:normal;animation:none}
+#serviceModal .modal__media img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;mix-blend-mode:normal;animation:none}
 #serviceModal .modal__body{padding:56px 52px 48px;gap:18px;justify-content:center}
 #serviceModal .modal__body h3{font-size:clamp(36px,3.8vw,52px)}   /* CHANGED: bigger title */
 #serviceModal .modal__body p{font-size:clamp(18px,1.6vw,22px)}

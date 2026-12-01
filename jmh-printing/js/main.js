@@ -42,9 +42,9 @@
   ];
 
   const REVIEWS = [
-    { q: 'Fast turnaround and the colors looked exactly like the preview.', n: 'Berto, cafe owner' },
-    { q: 'They handed our class shirts, names, and all, in one week.', n: 'Jenna, teacher' },
-    { q: 'The lightbox panaflex looks great at night. Highly recommended.', n: 'Mang kanor, hardware store' }
+    { q: 'Fast turnaround and the colors looked exactly like the preview.', n: 'Berto, Cafe Owner' },
+    { q: 'They handed our class shirts, names, and all, in one week.', n: 'Jenna, Teacher' },
+    { q: 'The lightbox panaflex looks great at night. Highly recommended.', n: 'Mang Kanor, Hardware Store' }
   ];
 
   const FAQS = [

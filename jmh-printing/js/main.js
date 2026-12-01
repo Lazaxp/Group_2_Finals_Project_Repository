@@ -10,7 +10,7 @@
 
 
   const SERVICES = [
-    { id: 'tarpaulin', title: 'Tarpaulin', img: 'Tarpauline.webp', popTitle: 'Tarpaulin', desc: 'Large-format tarpaulin printed in sharp, weather-resistant color. Great for birthdays, school events, store openings, campaigns and street advertising.',
+    { id: 'tarpaulin', title: 'Tarpaulin', img: 'svc-tarpaulin.webp', popTitle: 'Tarpaulin', desc: 'Large-format tarpaulin printed in sharp, weather-resistant color. Great for birthdays, school events, store openings, campaigns and street advertising.',
       points: ['Different sizes and dimensions\n(Sizes from 2×3 ft up to 10×20 ft)', 'Custom designs and layouts', 'Various tarpaulin materials', 'Eco-solvent print for outdoor use', 'Reinforced edges on request'] },
     { id: 'panaflex', title: 'Panaflex', img: 'svc-panaflex.webp', popTitle: 'Panaflex', desc: 'Bright, durable panaflex prints designed for illuminated signage and business displays. Great for storefronts, lightboxes, and outdoor advertisements.',
       points: ['Customized signboard designs', 'Different sizes and dimensions\n(ex. 2x3 ft, 3x4 ft, 5x6 ft)', 'Various layouts and colors', 'Full-color printing for vibrant graphics', 'Installation options'] },

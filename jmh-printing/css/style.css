@@ -157,7 +157,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
   background:linear-gradient(180deg,#c6e2fb 0%,#b9eef0 100%);
   overflow:hidden;
   border-block:1px solid #27406e}
-.services::before{content:"";position:absolute;inset:0;background:url(../images/servicesbg.png) center/cover no-repeat;opacity:.9;pointer-events:none}
+.services::before{content:"";position:absolute;inset:0;background:url(../images/servicesbg.png) center/100% 100% no-repeat;opacity:.9;pointer-events:none}
 .services .container{
   position:relative;
   }
@@ -415,6 +415,8 @@ body.lock{overflow:hidden}
   .nav__links a::after{display:none}
   .grid-services,.grid-projects{grid-template-columns:1fr}
   .row{grid-template-columns:1fr;gap:20px}
+  .contact__grid .form{order:1}
+  .contact__grid .info{order:2}
   .hero__cta .btn{flex:1 1 200px}
   .card,.form,.info{padding:24px 20px}
   .modal[open]{grid-template-columns:1fr}

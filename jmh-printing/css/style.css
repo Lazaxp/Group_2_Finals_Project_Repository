@@ -384,7 +384,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 /* >>>>>>>>>> CHANGED: bigger service pop-up (scales with the screen) >>>>>>>>>> */
 #serviceModal{width:min(1280px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   /* CHANGED: was 860px wide */
 #serviceModal .modal__media{min-height:min(640px,calc(100svh - 80px));padding:44px}   /* CHANGED: taller image side */
-#serviceModal .modal__media img{max-height:min(500px,56svh)}   /* CHANGED: bigger picture */
+#serviceModal .modal__media img{width:auto;height:auto;max-width:100%;max-height:min(500px,56svh)}   /* Fit each photo without cropping or stretching */
 #serviceModal .modal__body{padding:56px 52px 48px;gap:18px;justify-content:center}
 #serviceModal .modal__body h3{font-size:clamp(36px,3.8vw,52px)}   /* CHANGED: bigger title */
 #serviceModal .modal__body p{font-size:clamp(18px,1.6vw,22px)}
@@ -421,6 +421,9 @@ body.lock{overflow:hidden}
   .modal__body{padding:24px 22px}
   .modal__body h3{font-size:28px}
   .lb-nav{width:40px;height:52px}
+  #serviceModal .modal__media{min-height:0;padding:24px}
+  #serviceModal .modal__media img{max-height:min(200px,32svh)}
+  #serviceModal .modal__body{padding:24px 22px;gap:12px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

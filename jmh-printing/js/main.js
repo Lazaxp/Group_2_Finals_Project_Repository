@@ -24,7 +24,7 @@
   const PROJECTS = [
     { cat: 'Sintra Board', img: 'proj-sintra.webp', alt: 'PhilHealth storefront sign being installed', desc: 'A PhilHealth storefront sign printed with bold colors and clear branding.', pos: '50% 45%' },
     { cat: 'Souvenir', img: 'proj-souvenir.webp', alt: 'AsianVision anniversary mug', desc: 'A customized AsianVision 5 Years anniversary mug made to celebrate a special milestone.', pos: '50% 38%' },
-    { cat: 'T-shirt Printing', img: 'proj-tshirt.webp', alt: 'Cream T-shirt with a printed design', desc: 'Custom shirt printing featuring colorful designs and detailed prints.', pos: '50% 30%' },
+    { cat: 'T-shirt Printing', img: 'proj-tshirt.webp', alt: 'Cream T-shirt with a printed design', desc: 'Custom shirt printing featuring colorful designs and detailed prints.', pos: '50% 30%', lbPos: '50% 5%' }   /* CHANGED: lbPos = crop used only in the pop-up (shows the collar + logo centered like the Figma) */,
     { cat: 'Sticker', img: 'proj-sticker-mass.webp', alt: 'Red-and-white stickers reading “Make the Mass Latin Again”', desc: 'A custom-printed sticker featuring a bold red-and-white design with the phrase “Make the Mass Last Again.”', pos: '50% 45%' },
     { cat: 'Sticker', img: 'proj-sticker-shuttle.webp', alt: 'Printed warning-label stickers on a work table', desc: 'Custom printed stickers featuring warning labels, text, and colorful designs.', pos: '50% 55%' },
     { cat: 'Tarpaulin', img: 'proj-tarpaulin.webp', alt: 'Large tarpaulin being installed on a building', desc: 'A large event tarpaulin installed outdoors for an eye catching display.', pos: '50% 25%' }
@@ -222,7 +222,7 @@
     const vis = PROJECTS.filter(p => !p.node.classList.contains('is-hidden'));
     lbIndex = (i + vis.length) % vis.length;
     const p = vis[lbIndex];
-    $('#lbImg').src = 'images/' + p.img; $('#lbImg').alt = p.alt;
+    $('#lbImg').src = 'images/' + p.img; $('#lbImg').alt = p.alt; $('#lbImg').style.objectPosition = p.lbPos || p.pos;   // CHANGED: same crop as the card
     $('#lbTitle').textContent = p.cat; $('#lbDesc').textContent = p.desc;
     lb._vis = vis;
   }

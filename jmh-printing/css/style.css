@@ -477,7 +477,7 @@ body.lock{overflow:hidden}
 }
 
 @media (max-width:760px){
-  #serviceModal{width:calc(100vw - 16px);height:min(64svh,520px);max-height:calc(100svh - 24px);grid-template-rows:minmax(0,1fr)}
+  #serviceModal{width:calc(100vw - 16px);height:min(80vw,calc(100svh - 24px));max-height:calc(100svh - 24px);grid-template-rows:minmax(0,1fr)}
   #serviceModal[open]{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
   #serviceModal .modal__media{height:auto;min-height:0}
   #serviceModal .modal__media img{object-fit:contain}

@@ -447,17 +447,17 @@ body.lock{overflow:hidden}
 
 /* Phone service cards (match Figma) */
 @media (max-width:760px){
-  .grid-services{gap:11px;padding:0 14px}
-  .svc{border-width:4px}
-  .svc__img{height:140px;padding:0}
-  .svc__body{min-height:87px;justify-content:center;padding:12px 20px}
-  .svc__title{font-size:16px}
-  .svc__open{font-size:13px}
-  .svc__open svg{width:14px;height:14px}
+  .grid-services{gap:6px;padding:0 12px;margin-top:40px}
+  .svc{border-width:5px}
+  .svc__img{height:140px;padding:8px 0}
+  .svc__body{min-height:85px;justify-content:center;padding:12px 20px}
+  .svc__title{font-size:17px}
+  .svc__open{font-size:15px}
+  .svc__open svg{width:16px;height:16px}
 
   .svc__img{height:140px;padding:0}
   .grid-services .svc:nth-child(1) .svc__img img{scale:.95;translate:3px 0}
   .grid-services .svc:nth-child(2) .svc__img img{scale:.85;translate:-6px 6px}
   .grid-services .svc:nth-child(3) .svc__img img{scale:1.04;translate:8px -3px}
   .grid-services .svc:nth-child(4) .svc__img img{scale:.98;translate:11px 3px}
-  }
+}

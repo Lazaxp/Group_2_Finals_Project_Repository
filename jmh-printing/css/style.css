@@ -405,6 +405,7 @@ body.lock{overflow:hidden}
   .hero{align-items:flex-start;padding-top:120px}
 }
 @media (max-width:760px){
+  .services::before{background-size:100% 100%}
   .nav{grid-template-columns:1fr auto;padding:0 10px 0 16px;border-radius:24px}
   .nav__toggle{display:flex}
   .nav__links{grid-column:auto;position:absolute;left:-1.5px;right:-1.5px;top:calc(100% + 8px);flex-direction:column;gap:0;padding:8px 20px;background:#fff;border:1.5px solid #000;border-radius:20px;box-shadow:0 18px 40px rgba(0,20,80,.3);opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s var(--ease)}

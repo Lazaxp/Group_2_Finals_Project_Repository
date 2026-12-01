@@ -367,7 +367,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 
 .modal--light{width:min(900px,calc(100vw - 28px));border:4px solid var(--card-border);border-radius:19px;background:#13294f;overflow:hidden}   
 .modal--light::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}   
-.modal--light img{aspect-ratio:2.4/1;height:auto;max-height:none;object-fit:cover;background:#cfd8e6}   
+.modal--light img{height:auto;max-height:calc(100svh - 170px);object-fit:contain;object-position:center;background:#cfd8e6}
 .modal--light figcaption{background:#13294f;padding:14px 22px 16px}
 .modal--light figcaption strong{font-size:18px}
 .modal--light figcaption span{font-size:14px;line-height:1.25}

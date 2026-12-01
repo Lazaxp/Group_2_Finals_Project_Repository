@@ -454,4 +454,10 @@ body.lock{overflow:hidden}
   .svc__title{font-size:16px}
   .svc__open{font-size:13px}
   .svc__open svg{width:14px;height:14px}
+
+  .svc__img{height:140px;padding:0}
+  .grid-services .svc:nth-child(1) .svc__img img{scale:.95;translate:3px 0}
+  .grid-services .svc:nth-child(2) .svc__img img{scale:.85;translate:-6px 6px}
+  .grid-services .svc:nth-child(3) .svc__img img{scale:1.04;translate:8px -3px}
+  .grid-services .svc:nth-child(4) .svc__img img{scale:.98;translate:11px 3px}
   }

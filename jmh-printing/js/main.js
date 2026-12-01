@@ -8,17 +8,28 @@
   const FORM_ENDPOINT = '';
   const SHOP_EMAIL = 'joberthao13@gmail.com';
 
+
   const SERVICES = [
-    { id: 'tarpaulin', title: 'Tarpaulin', img: 'svc-tarpaulin.webp', desc: 'Large-format tarpaulin prints for events, storefronts, banners and outdoor advertising.' },
-    { id: 'panaflex', title: 'Panaflex', img: 'svc-panaflex.webp', desc: 'Panaflex for lightboxes and signage — bright, sharp color that looks great even at night.' },
-    { id: 'sticker', title: 'Sticker', img: 'svc-sticker.webp', desc: 'Custom-printed stickers: labels, warning signs, decals and promo stickers.' },
-    { id: 'tshirt', title: 'T-shirt Printing', img: 'svc-tshirt.webp', desc: 'Custom shirts for classes, teams, companies and events — names and designs included.' },
-    { id: 'cards', title: 'Calling Cards', img: 'svc-cards.webp', desc: 'Professional calling cards that make a good first impression.' },
-    { id: 'sintra', title: 'Sintra Board', img: 'svc-sentra.webp', desc: 'Rigid printed boards for signs, storefronts and displays.' },
-    { id: 'ink', title: 'Ink', img: 'svc-ink.webp', desc: 'Printing ink for your own machines. Ask us which types are available.' },
-    { id: 'souvenir', title: 'Souvenirs', img: 'svc-souvenir.webp', desc: 'Personalized mugs and giveaways for anniversaries, milestones and events.' },
-    { id: 'layout', title: 'Layouting', img: 'svc-layouting.webp', desc: 'Don’t have a design yet? Our layout team can create or fix your artwork before printing.' }
+    { id: 'tarpaulin', title: 'Tarpaulin', img: 'svc-tarpaulin.webp', popTitle: 'Tarpaulin', desc: 'Large-format tarpaulin printed in sharp, weather-resistant color. Great for birthdays, school events, store openings, campaigns and street advertising.',
+      points: ['Different sizes and dimensions\n(Sizes from 2×3 ft up to 10×20 ft)', 'Custom designs and layouts', 'Various tarpaulin materials', 'Eco-solvent print for outdoor use', 'Reinforced edges on request'] },
+    { id: 'panaflex', title: 'Panaflex', img: 'svc-panaflex.webp', popTitle: 'Panaflex', desc: 'Bright, durable panaflex prints designed for illuminated signage and business displays. Great for storefronts, lightboxes, and outdoor advertisements.',
+      points: ['Customized signboard designs', 'Different sizes and dimensions\n(ex. 2x3 ft, 3x4 ft, 5x6 ft)', 'Various layouts and colors', 'Full-color printing for vibrant graphics', 'Installation options'] },
+    { id: 'sticker', title: 'Sticker', img: 'svc-sticker.webp', popTitle: 'Sticker', desc: 'High-quality custom stickers printed in vibrant colors and various shapes. Perfect for product labels, packaging, branding, and personal use.',
+      points: ['Different sizes and shapes', 'Customized designs', 'Various sticker materials', 'Die-cut and other cutting styles', 'Matte or glossy finishes'] },
+    { id: 'tshirt', title: 'T-shirt Printing', img: 'svc-tshirt.webp', popTitle: 'T-shirt printing', desc: 'Customized shirt printing with vibrant designs and quality finishes. Great for events, organizations, businesses, and personalized apparel.',
+      points: ['Different shirt sizes and colors', 'Customized designs and artwork', 'Full-color printing options', 'Front and back printing', 'Different printing styles', 'Bulk orders available'] },
+    { id: 'cards', title: 'Calling Cards', img: 'svc-cards.webp', popTitle: 'Calling cards', desc: 'Professionally printed calling cards that make your business stand out. Perfect for sharing contact details and creating a lasting impression.',
+      points: ['Customized layouts', 'Different card sizes', 'Various paper types', 'Single or double-sided printing', 'Matte or glossy finishes'] },
+    { id: 'sintra', title: 'Sintra Board', img: 'svc-sentra.webp', popTitle: 'Sintra board', desc: 'Lightweight and durable printed boards with sharp, eye-catching designs. Ideal for signage, displays, presentations, and promotional materials.',
+      points: ['Custom sizes and dimensions', 'Available in different thicknesses', 'Smooth surface for quality printing'] },
+    { id: 'ink', title: 'Ink', img: 'svc-ink.webp', popTitle: 'Ink', desc: 'Quality printing ink designed to deliver rich colors and clear results. Perfect for maintaining vibrant prints and consistent output.',
+      points: ['Available colors: Red, Blue, Yellow, and Black', 'Different ink brands', 'Different bottle sizes and capacities', 'Compatible ink types for various printer models'] },
+    { id: 'souvenir', title: 'Souvenirs', img: 'svc-souvenir.webp', popTitle: 'Souvenirs', desc: 'Personalized souvenirs made to make every occasion memorable. Great for birthdays, weddings, celebrations, giveaways, and special events.',
+      points: ['Customized names, photos, and messages', 'Personalized designs', 'Different souvenir styles and materials', 'Event-themed layouts', 'Available for individual and bulk orders'] },
+    { id: 'layout', title: 'Layouting', img: 'svc-layouting.webp', popTitle: 'Layouting', desc: 'Creative and customized design layouts made to bring your ideas to life. Perfect for banners, invitations, business materials, and other print projects.',
+      points: ['Different invitation sizes', 'Customized themes and layouts', 'Personalized event details', 'Different design styles', 'Various paper types', 'High-resolution and print-ready designs'] }
   ];
+ 
   const SEND_US = ['Your design file or a short description of your idea', 'The size and quantity you need', 'When you need it'];
 
   const PROJECTS = [
@@ -106,8 +117,7 @@
     c.innerHTML = `<p>${esc(r.q)}</p><footer><cite>${esc(r.n)}</cite><span class="stars">5 ${STAR}</span></footer>`;
     track.appendChild(c);
   });
-  // Half the track = 2 sets → -50% loops seamlessly
-  /* >>>>>>>>>> CHANGED: carousel auto-scrolls by itself (JavaScript) and is NOT clickable >>>>>>>>>> */
+
   // Works even if the CSS animation is blocked/overridden (old CSS, "reduce motion", etc.).
   const marqueeEl = $('#marquee');
   marqueeEl.style.pointerEvents = 'none';          // no click, hover or touch
@@ -126,7 +136,7 @@
     requestAnimationFrame(slide);
   }
   requestAnimationFrame(slide);
-  /* <<<<<<<<<< END CHANGED <<<<<<<<<< */
+  
 
   /* ---------- Build: FAQ accordion ---------- */
   const faq = $('#faqList');
@@ -210,9 +220,9 @@
   function openService(s) {
     currentService = s;
     $('#svcImg').src = 'images/' + s.img; $('#svcImg').alt = s.title;
-    $('#svcTitle').textContent = s.title;
+    $('#svcTitle').textContent = s.popTitle || s.title;
     $('#svcDesc').textContent = s.desc;
-    $('#svcList').innerHTML = SEND_US.map(t => `<li>${esc(t)}</li>`).join('');
+    $('#svcList').innerHTML = (s.points || SEND_US).map(t => `<li>${esc(t).replace(/\n/g, '<br>')}</li>`).join('');
     svcModal.showModal(); lockBody(true);
   }
   $('#svcQuote').addEventListener('click', () => { svcModal.close(); goQuote(currentService && currentService.title); });

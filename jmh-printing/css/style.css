@@ -245,7 +245,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .timeline::after{background:var(--mint);transform-origin:top;transform:scaleY(var(--p))}
 .timeline li{position:relative;padding:0 0 30px 28px}
 .timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:-5px;top:14px;width:13px;height:13px;margin-left:-26px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(251,166,24,.6);transform:scale(0);transition:transform .5s var(--ease)}
+.timeline li::before{content:"";position:absolute;left:-5px;top:14px;z-index:1;width:13px;height:13px;margin-left:-26px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(251,166,24,.6);transform:scale(0);transition:transform .5s var(--ease)}
 .timeline li.in::before{transform:scale(1);animation:ping 1.8s .5s 2}
 @keyframes ping{70%{box-shadow:0 0 0 12px rgba(251,166,24,0)}100%{box-shadow:0 0 0 0 rgba(251,166,24,0)}}
 .timeline h3{font-family:var(--f-hero);font-weight:400;font-size:24px;color:var(--orange);line-height:1.3}

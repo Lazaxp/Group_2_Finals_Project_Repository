@@ -382,14 +382,14 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .modal__body .modal__close{background:rgba(255,255,255,.12)}
 /* <<<<<<<<<< END CHANGED <<<<<<<<<< */
 /* >>>>>>>>>> CHANGED: bigger service pop-up (scales with the screen) >>>>>>>>>> */
-#serviceModal{width:min(1120px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   /* CHANGED: was 860px wide */
-#serviceModal .modal__media{min-height:min(560px,calc(100svh - 80px));padding:40px}   /* CHANGED: taller image side */
-#serviceModal .modal__media img{max-height:min(420px,50svh)}   /* CHANGED: bigger picture */
-#serviceModal .modal__body{padding:48px 44px 40px;gap:16px;justify-content:center}
-#serviceModal .modal__body h3{font-size:clamp(34px,3.4vw,46px)}   /* CHANGED: bigger title */
-#serviceModal .modal__body p{font-size:clamp(17px,1.5vw,20px)}
-#serviceModal .modal__body li{font-size:clamp(16px,1.4vw,19px);padding-left:28px}
-#serviceModal .modal__actions .btn{font-size:19px;padding:15px 24px}
+#serviceModal{width:min(1280px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   /* CHANGED: was 860px wide */
+#serviceModal .modal__media{min-height:min(640px,calc(100svh - 80px));padding:44px}   /* CHANGED: taller image side */
+#serviceModal .modal__media img{max-height:min(500px,56svh)}   /* CHANGED: bigger picture */
+#serviceModal .modal__body{padding:56px 52px 48px;gap:18px;justify-content:center}
+#serviceModal .modal__body h3{font-size:clamp(36px,3.8vw,52px)}   /* CHANGED: bigger title */
+#serviceModal .modal__body p{font-size:clamp(18px,1.6vw,22px)}
+#serviceModal .modal__body li{font-size:clamp(17px,1.5vw,21px);padding-left:30px}
+#serviceModal .modal__actions .btn{font-size:20px;padding:16px 28px}
 /* <<<<<<<<<< END CHANGED <<<<<<<<<< */
 body.lock{overflow:hidden}
  

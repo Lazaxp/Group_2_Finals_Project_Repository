@@ -34,7 +34,7 @@
 
   const PROJECTS = [
     { cat: 'Sintra Board', img: 'proj-sintra.webp', alt: 'PhilHealth storefront sign being installed', desc: 'A PhilHealth storefront sign printed with bold colors and clear branding.', pos: '50% 45%' },
-    { cat: 'Souvenir', img: 'proj-souvenir.webp', alt: 'AsianVision anniversary mug', desc: 'A customized AsianVision 5 Years anniversary mug made to celebrate a special milestone.', pos: '50% 38%' },
+    { cat: 'Souvenir', img: 'proj-souvenir.webp', alt: 'AsianVision anniversary mug', desc: 'A customized AsianVision 50 Years anniversary mug made to celebrate a special milestone.', pos: '50% 38%' },
     { cat: 'T-shirt Printing', img: 'proj-tshirt.webp', alt: 'Cream T-shirt with a printed design', desc: 'Custom shirt printing featuring colorful designs and detailed prints.', pos: '50% 30%' },
     { cat: 'Sticker', img: 'proj-sticker-mass.webp', alt: 'Red-and-white stickers reading “Make the Mass Latin Again”', desc: 'A custom-printed sticker featuring a bold red-and-white design with the phrase “Make the Mass Last Again.”', pos: '50% 45%' },
     { cat: 'Sticker', img: 'proj-sticker-shuttle.webp', alt: 'Printed warning-label stickers on a work table', desc: 'Custom printed stickers featuring warning labels, text, and colorful designs.', pos: '50% 55%' },

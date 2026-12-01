@@ -449,7 +449,7 @@ body.lock{overflow:hidden}
 @media (max-width:760px){
   .grid-services{gap:11px;padding:0 14px}
   .svc{border-width:4px}
-  .svc__img{height:140px;padding:8px 0}
+  .svc__img{height:140px;padding:0}
   .svc__body{min-height:87px;justify-content:center;padding:12px 20px}
   .svc__title{font-size:16px}
   .svc__open{font-size:13px}

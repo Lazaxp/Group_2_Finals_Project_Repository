@@ -431,3 +431,14 @@ body.lock{overflow:hidden}
   .marquee__track{animation-name:scrollX!important;animation-duration:38s!important;animation-iteration-count:infinite!important;animation-timing-function:linear!important}   /*keeps the carousel auto-scrolling */
 
 }
+
+/* Phone hero printer */
+@media (max-width:760px){
+  .hero__inner{grid-template-columns:minmax(0,1fr)}
+  .hero__art{margin:0 calc(-1 * var(--pad));min-width:0}
+  .hero__art img{width:100%;max-width:none;height:auto;margin:30px 0 0}
+}
+
+/* Keep the printer's proportions at every screen size */
+.hero__art img{height:auto}
+

@@ -265,7 +265,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .review footer{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .review cite{font-family:var(--f-hero);font-style:normal;font-weight:600;font-size:17px;color:var(--mint)}
 .stars{display:inline-flex;align-items:center;gap:4px;font-size:24px;color:#fc0}
-.stars svg{width:28px;height:28px}
+.stars svg{width:28px;height:28px;transform:translateY(-2px)}
  
 /* ===== FAQ ===== */
 .faq{background:#fff;padding:45px 0 60px}

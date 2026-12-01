@@ -410,7 +410,7 @@ body.lock{overflow:hidden}
   .nav__toggle{display:flex}
   .nav__links{grid-column:auto;position:absolute;left:-1.5px;right:-1.5px;top:calc(100% + 8px);flex-direction:column;gap:0;padding:8px 20px;background:#fff;border:1.5px solid #000;border-radius:20px;box-shadow:0 18px 40px rgba(0,20,80,.3);opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s var(--ease)}
   .nav__links.open{opacity:1;visibility:visible;transform:none}
-  .nav__links a{padding:14px 0;border-bottom:1px solid #e5e9f2}
+  .nav__links a{padding:14px 0;border-bottom:1px solid #e5e9f2;text-align:center}
   .nav__links li:last-child a{border:0}
   .nav__links a::after{display:none}
   .grid-services,.grid-projects{grid-template-columns:1fr}

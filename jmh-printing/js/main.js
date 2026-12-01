@@ -107,8 +107,26 @@
     track.appendChild(c);
   });
   // Half the track = 2 sets → -50% loops seamlessly
-  // (touch devices: tap to pause/resume)
-  $('#marquee').addEventListener('click', e => e.currentTarget.classList.toggle('paused'));
+  /* >>>>>>>>>> CHANGED: carousel auto-scrolls by itself (JavaScript) and is NOT clickable >>>>>>>>>> */
+  // Works even if the CSS animation is blocked/overridden (old CSS, "reduce motion", etc.).
+  const marqueeEl = $('#marquee');
+  marqueeEl.style.pointerEvents = 'none';          // no click, hover or touch
+  marqueeEl.style.userSelect = 'none';
+  marqueeEl.style.cursor = 'default';
+  track.style.animation = 'none';                  // JS drives the movement instead of CSS
+  const SPEED = 60;                                // pixels per second (raise = faster)
+  let offset = 0, last = performance.now();
+  function slide(now) {
+    const dt = Math.min(now - last, 100) / 1000; last = now;
+    const loop = track.scrollWidth / 2;            // 2 of the 4 copies = one seamless loop
+    if (loop > 0) {
+      offset = (offset + SPEED * dt) % loop;
+      track.style.transform = `translate3d(${-offset}px,0,0)`;
+    }
+    requestAnimationFrame(slide);
+  }
+  requestAnimationFrame(slide);
+  /* <<<<<<<<<< END CHANGED <<<<<<<<<< */
 
   /* ---------- Build: FAQ accordion ---------- */
   const faq = $('#faqList');

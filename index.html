@@ -100,7 +100,7 @@
 
     <!-- ============ FEEDBACK ============ -->
     <section class="feedback" id="feedback">
-      <div class="container"><h2 class="section-title section-title--sm reveal">Customers Feedback</h2></div>
+      <div class="container"><h2 class="section-title section-title--sm reveal">Customers feedback</h2></div>
       <div class="marquee" id="marquee" tabindex="0" aria-label="Customer reviews (hover or focus to pause)">
         <div class="marquee__track" id="marqueeTrack"></div>
       </div>
@@ -180,11 +180,11 @@
     <div class="modal__body">
       <h3 id="svcTitle"></h3>
       <p id="svcDesc"></p>
-      <h4>Send us</h4>
+      <!-- CHANGED: removed the "Send us" heading (each service now has its own bullet list) -->
       <ul id="svcList"></ul>
       <div class="modal__actions">
         <button class="btn btn--green" id="svcQuote">Request a quote</button>
-        <button class="btn btn--ghost btn--ghost-dark" data-close>Close</button>
+        <!-- CHANGED: removed the "Close" button (the × at the top right still closes the pop-up) -->
       </div>
     </div>
   </dialog>

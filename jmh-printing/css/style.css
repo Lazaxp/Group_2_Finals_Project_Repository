@@ -64,11 +64,18 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .nav-wrap.scrolled{padding-top:10px}
 .nav-wrap.scrolled .nav{box-shadow:0 10px 30px rgba(0,20,80,.28);background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
 .nav__logo img{height:38px;width:auto;margin-block:3px}
+.nav__logo{margin-left:clamp(8px,2.5vw,48px);font-family:var(--f-hero);font-weight:600;font-size:22px;line-height:1;letter-spacing:-.01em;color:var(--navy);white-space:nowrap}
 .nav__links{display:flex;gap:clamp(20px,3vw,40px);grid-column:2}
 .nav__links a{position:relative;display:block;padding:10px 10px;font-weight:700;font-size:16px;color:#2a2f3a;border-radius: 8px;transition:color .25s}
 .nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .nav__links a:hover{color:#00813d}  
 .nav__links a.is-active{color:#00813d;}
+.nav__cta{grid-column:3;grid-row:1;justify-self:end;margin-right:clamp(8px,2vw,36px);padding:8px 18px;border:1px solid var(--mint);position:relative;overflow:hidden;border-radius:8px;background:var(--mint);color:var(--ink);font-family:var(--f-body);font-weight:700;font-size:15px;line-height:1.2;white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.nav__cta:hover{transform:translateY(-3px);background:rgba(53,208,127,.18);color:var(--ink);box-shadow:0 10px 26px rgba(0,0,0,.2)}
+.nav__cta:active{transform:translateY(0) scale(.98)}
+.nav__cta::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);transition:transform .6s var(--ease)}
+.nav__cta:hover::after{transform:translateX(120%)}
+@media (max-width:760px){.nav__cta{display:none}}
 .nav__toggle{display:none;width:44px;height:44px;margin-left:auto;grid-column:3;flex-direction:column;justify-content:center;align-items:center;gap:5px}
 .nav__toggle span{width:22px;height:2.5px;background:#0f2146;border-radius:2px;transition:.3s var(--ease)}
 .nav__toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
@@ -171,7 +178,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
   flex-direction:column;
   text-align:left;
   background:var(--royal);
-  border:5px solid var(--card-border);
+  border:1px solid var(--royal);
   border-radius:19px;
   overflow:hidden;
   cursor:pointer;
@@ -179,7 +186,7 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
   box-shadow:0 6px 14px rgba(0,60,90,.15)}
 .svc:hover,.svc:focus-visible{transform:translateY(-8px) scale(1.015);box-shadow:0 22px 34px rgba(0,50,120,.3)}
 
-.svc:hover,.svc:focus-visible{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,169,102,.35),0 22px 34px rgba(0,169,102,.4)}   /* border turns bright green + green glow */
+.svc:hover,.svc:focus-visible{border-color:var(--royal);box-shadow:0 0 0 3px rgba(0,87,255,.28),0 22px 34px rgba(0,50,120,.3)}
 
 .svc{padding:0}                 
 .svc__img{
@@ -218,10 +225,10 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .chip:hover{background:#fff;transform:translateY(-2px)}
 .chip.is-active{background:var(--royal);border-color:var(--royal);color:#fff}
 .grid-projects{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}   
-.proj{display:flex;flex-direction:column;text-align:left;background:var(--royal);border:5px solid var(--card-border);border-radius:19px;overflow:hidden;cursor:zoom-in;transition:transform .35s var(--ease),box-shadow .35s,opacity .4s,border-color .35s}
+.proj{display:flex;flex-direction:column;text-align:left;background:var(--royal);border:1px solid var(--royal);border-radius:19px;overflow:hidden;cursor:zoom-in;transition:transform .35s var(--ease),box-shadow .35s,opacity .4s,border-color .35s}
 .proj:hover,.proj:focus-visible{transform:translateY(-8px);box-shadow:0 22px 34px rgba(0,50,120,.3)}
 
-.proj:hover,.proj:focus-visible{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,169,102,.35),0 22px 34px rgba(0,169,102,.4)}  
+.proj:hover,.proj:focus-visible{border-color:var(--royal);box-shadow:0 0 0 3px rgba(0,87,255,.28),0 22px 34px rgba(0,50,120,.3)}  
 
 .proj{padding:0}               
 .proj__img{width:100%}          
@@ -452,7 +459,7 @@ body.lock{overflow:hidden}
 /* Phone service cards (match Figma) */
 @media (max-width:760px){
   .grid-services{gap:11px;padding:0 14px}
-  .svc{border-width:4px}
+  .svc{border-width:1px}
   .svc__img{height:140px;padding:8px 0}
   .svc__body{min-height:87px;justify-content:center;padding:12px 20px}
   .svc__title{font-size:16px}

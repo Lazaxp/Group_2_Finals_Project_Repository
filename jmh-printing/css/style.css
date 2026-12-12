@@ -392,28 +392,28 @@ h1,h2,h3,h4,p,dl,dd,figure{margin:0}
 .lb-nav:hover{background:var(--royal)}
 .lb-prev{left:10px}.lb-next{right:10px}
 
-.modal--light{width:min(900px,calc(100vw - 28px));border:4px solid var(--card-border);border-radius:19px;background:#13294f;overflow:hidden}   
+.modal--light{width:min(900px,calc(100vw - 28px));border:0;border-radius:19px;background:#13294f;overflow:hidden}   
 .modal--light::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(6px)}   
 .modal--light img{aspect-ratio:2.4/1;height:auto;max-height:none;object-fit:cover;background:#cfd8e6}   
 .modal--light figcaption{background:#13294f;padding:14px 22px 16px}
 .modal--light figcaption strong{font-size:18px}
 .modal--light figcaption span{font-size:14px;line-height:1.25}
 .modal--light .modal__close{width:30px;height:30px;right:12px;top:12px;font-size:20px;background:rgba(15,33,70,.85)}   
-.modal--light .modal__close:hover{background:#e5484d;transform:none}   /*  turns red on hover */
+.modal--light .modal__close:hover{background:#e5484d;transform:none}  
 .modal--light .lb-nav{width:30px;height:36px;border-radius:8px;font-size:22px;background:rgba(15,33,70,.85)}   
 .modal--light .lb-nav:hover{background:#000}
 .modal__body{background:#13294f;color:#fff}   
 .modal__body h3{color:#fff}
 .modal__body h4{color:var(--mint)}  
-.modal__body li::before{color:var(--mint)}  
+.modal__body li::before{color:var(--mint)}   
 .modal__body .modal__close{background:rgba(255,255,255,.12)}
 
-#serviceModal{width:min(1280px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   /* 860px wide */
-#serviceModal .modal__close:hover{transform: none; background:#e5484d}   /* turns red on hover */
+#serviceModal{width:min(1280px,calc(100vw - 40px));max-height:calc(100svh - 40px)}   
+#serviceModal .modal__close:hover{transform: none; background:#e5484d}  
 #serviceModal .modal__media{position:relative;min-height:min(640px,calc(100svh - 80px));padding:0;overflow:hidden}
 #serviceModal .modal__media img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;mix-blend-mode:normal;animation:none}
 #serviceModal .modal__body{padding:56px 52px 48px;gap:18px;justify-content:center}
-#serviceModal .modal__body h3{font-size:clamp(36px,3.8vw,52px)}   /* CHANGED: bigger title */
+#serviceModal .modal__body h3{font-size:clamp(36px,3.8vw,52px)}   
 #serviceModal .modal__body p{font-size:clamp(18px,1.6vw,22px)}
 #serviceModal .modal__body li{font-size:clamp(17px,1.5vw,21px);padding-left:30px}
 #serviceModal .modal__actions .btn{font-size:20px;padding:16px 28px}
@@ -474,7 +474,7 @@ body.lock{overflow:hidden}
 /* Keep the printer's proportions at every screen size */
 .hero__art img{height:auto}
 
-/* Phone service cards */
+/* Phone service cards (match Figma) */
 @media (max-width:760px){
   .grid-services{gap:11px;padding:0 14px}
   .svc{border-width:1px}
@@ -484,7 +484,7 @@ body.lock{overflow:hidden}
   .svc__open{font-size:13px}
   .svc__open svg{width:14px;height:14px}
 }
-/* Phone service popup */ 
+/* Phone service popup (match Figma) */ 
 @media (max-width:760px){
   .modal{width:calc(100vw - 50px);border-radius:20px}
   .modal[open]{grid-template-columns:1fr 1fr}
@@ -513,6 +513,33 @@ body.lock{overflow:hidden}
   #serviceModal .modal__actions .btn{font-size:clamp(10px,3vw,13px);padding:7px 9px}
 }
 
+/* project pop-up: arrows centred on the photo at every size (900px / 2.4 ratio) */
+.modal--light .lb-nav{top:calc(min(900px,100vw - 28px) / 4.8 - 18px)}
+
+/* upright tablets: taller photo */
+@media (max-width:1000px) and (orientation:portrait){
+  .modal--light img{aspect-ratio:16/10}
+  .modal--light .lb-nav{top:calc(min(900px,100vw - 28px) * .3125 - 18px)}
+}
+/* phones: both pop-ups use the same 8px side margin */
+@media (max-width:760px){
+  #lightbox{width:calc(100vw - 16px);max-width:none}
+  #serviceModal{max-width:none}
+  #serviceModal{height:fit-content;min-height:min(80vw,calc(100svh - 24px));grid-template-rows:auto}
+  #serviceModal .modal__body{padding-bottom:18px}
+}
+@media (max-width:760px) and (orientation:portrait){
+  .modal--light .lb-nav{top:calc((100vw - 16px) * .3125 - 18px)}
+}
+@media (max-width:600px) and (orientation:portrait){
+  .modal--light img{aspect-ratio:4/3}
+  .modal--light .lb-nav{top:calc((100vw - 16px) * .375 - 18px)}
+}
+/* phones held sideways: keep the whole project pop-up on screen */
+@media (orientation:landscape) and (max-height:500px){
+  .modal--light img{aspect-ratio:auto;height:calc(100svh - 120px)}
+  .modal--light .lb-nav{top:calc((100svh - 120px) / 2 - 18px)}
+}
 
 
 

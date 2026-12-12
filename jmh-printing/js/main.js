@@ -36,9 +36,9 @@
     { cat: 'Sintra Board', img: 'proj-sintra.webp', alt: 'PhilHealth storefront sign being installed', desc: 'A PhilHealth storefront sign printed with bold colors and clear branding.', pos: '50% 45%' },
     { cat: 'Souvenir', img: 'proj-souvenir.webp', alt: 'AsianVision anniversary mug', desc: 'A customized AsianVision 50 Years anniversary mug made to celebrate a special milestone.', pos: '50% 38%' },
     { cat: 'T-shirt Printing', img: 'proj-tshirt.webp', alt: 'Cream T-shirt with a printed design', desc: 'Custom shirt printing featuring colorful designs and detailed prints.', pos: '50% 30%', lbPos: '50% 5%' },
-    { cat: 'Sticker', img: 'proj-sticker-mass.webp', alt: 'Red-and-white stickers reading “Make the Mass Latin Again”', desc: 'A custom-printed sticker featuring a bold red-and-white design with the phrase “Make the Mass Last Again.”', pos: '50% 45%' },
+    { cat: 'Sticker', img: 'proj-sticker-mass.webp', alt: 'Red-and-white stickers reading “Make the Mass Latin Again”', desc: 'A custom-printed sticker featuring a bold red-and-white design with the phrase “Make the Mass Latin Again.”', pos: '50% 45%' },
     { cat: 'Sticker', img: 'proj-sticker-shuttle.webp', alt: 'Printed warning-label stickers on a work table', desc: 'Custom printed stickers featuring warning labels, text, and colorful designs.', pos: '50% 55%' },
-    { cat: 'Tarpaulin', img: 'proj-tarpaulin.webp', alt: 'Large tarpaulin being installed on a building', desc: 'A large event tarpaulin installed outdoors for an eye catching display.', pos: '50% 25%' }
+    { cat: 'Tarpaulin', img: 'proj-tarpaulin.webp', alt: 'Large tarpaulin being installed on a building', desc: 'A large event tarpaulin installed outdoors for an eye-catching display.', pos: '50% 25%' }
   ];
 
   const REVIEWS = [
@@ -113,7 +113,7 @@
   const track = $('#marqueeTrack');
   [...REVIEWS, ...REVIEWS, ...REVIEWS, ...REVIEWS].forEach((r, i) => {
     const c = el('blockquote', 'review');
-    if (i >= REVIEWS.length * 2) c.setAttribute('aria-hidden', 'true');
+    if (i >= REVIEWS.length) c.setAttribute('aria-hidden', 'true');
     c.innerHTML = `<p>${esc(r.q)}</p><footer><cite>${esc(r.n)}</cite><span class="stars">5 ${STAR}</span></footer>`;
     track.appendChild(c);
   });
@@ -322,7 +322,8 @@
           try { await navigator.clipboard.writeText(body); ev.target.textContent = 'Copied ✓'; } catch (_) { ev.target.textContent = 'Copy failed'; }
         });
       }
-      form.reset(); $$('.field', form).forEach(f => f.classList.remove('invalid'));
+      if (FORM_ENDPOINT) form.reset();
+      $$('.field', form).forEach(f => f.classList.remove('invalid'));
     } catch (err) {
       status.className = 'form__status bad';
       status.innerHTML = `Sorry, that didn’t go through. Please try again or email <a href="${mailto}"><u>${SHOP_EMAIL}</u></a>.`;

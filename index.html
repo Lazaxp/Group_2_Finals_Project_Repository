@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JMH Tarpaulin | Quality Printing Services</title>
-  <meta name="description" content="JMH Tarpaulin: Panaflex, Stickers, T-shirt printing, souvenirs, calling cards and layout design. Request a quote today.">
+  <title>JMH Printing | Quality Printing Services</title>
+  <meta name="description" content="JMH Printing: Panaflex, Stickers, T-shirt printing, souvenirs, calling cards and layout design. Request a quote today.">
   <meta name="theme-color" content="#012ea1">
   <link rel="icon" href="images/logo.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- CHANGED: added weight 400 (Regular) of Bricolage Grotesque for the non-bold headings -->
+  <!-- Added weight 400 (Regular) of Bricolage Grotesque for the non-bold headings -->
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -102,8 +102,8 @@
 
     <!-- ============ FEEDBACK ============ -->
     <section class="feedback" id="feedback">
-      <div class="container"><h2 class="section-title section-title--sm reveal">Customers feedback</h2></div>
-      <div class="marquee" id="marquee" tabindex="0" aria-label="Customer reviews (hover or focus to pause)">
+      <div class="container"><h2 class="section-title section-title--sm reveal">Customer feedback</h2></div>
+      <div class="marquee" id="marquee" role="region" aria-label="Customer reviews">
         <div class="marquee__track" id="marqueeTrack"></div>
       </div>
     </section>
@@ -111,7 +111,7 @@
     <!-- ============ FAQ ============ -->
     <section class="faq" id="faq">
       <div class="container">
-        <h2 class="section-title section-title--sm reveal">Common asked questions</h2>
+        <h2 class="section-title section-title--sm reveal">Commonly asked questions</h2>
         <p class="section-sub section-sub--dark reveal">Quick answers before you order.</p>
         <div class="faq__list" id="faqList"></div>
       </div>
@@ -126,7 +126,7 @@
         <div class="contact__grid">
           <aside class="card info reveal">
             <dl>
-              <div><dt>Address</dt><dd>77 Hermana Fausta St, Baranggay 11, Lucena City, Quezon</dd></div>
+              <div><dt>Address</dt><dd>77 Hermana Fausta St, Barangay 11, Lucena City, Quezon</dd></div>
               <div><dt>Phone</dt><dd><a href="tel:+639102514690">09102514690</a></dd></div>
               <div><dt>Email</dt><dd><a href="mailto:joberthao13@gmail.com">joberthao13@gmail.com</a></dd></div>
               <div><dt>Hours <span class="open-badge" id="openBadge" hidden></span></dt><dd>Mon to Sat, 8 AM to 6 PM</dd></div>
@@ -171,7 +171,15 @@
     </section>
   </main>
 
-  <footer class="footer"><p>© 2026 JMH Printing. All rights reserved.</p></footer>
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="footer__logo" href="#home" aria-label="JMH Printing — back to home"><img src="images/logo.webp" alt="JMH Tarpaulin logo" loading="lazy"></a>
+      <div class="footer__text">
+        <p class="footer__copy">© 2026 JMH Printing. All rights reserved.</p>
+        <p>Quality printing for your business and everyday needs.</p>
+      </div>
+    </div>
+  </footer>
 
   <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
 
